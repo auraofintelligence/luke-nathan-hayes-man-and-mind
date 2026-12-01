@@ -33,7 +33,7 @@ The homepage centres Luke's canonical horn-torus geometry: 12 rows by 24 columns
 
 This edition publishes the i C. infinity ring favicon, a Luke portrait, three music-world images and a speculative visual study already present in Luke's public archive. The *A Protopian Gambit* cover supplied for this project is now part of the artwork rather than a placeholder.
 
-The song choices come from Albums 3, 4 and 5. Their titles and lyric themes set the intended placement inside colourful smartphone frames until Luke brings the selected video files onto this laptop.
+The song choices come from Albums 3, 4 and 5. The 30 October 2026 media update replaces earlier placeholder arrangements with selected portrait lyric-video players and reviewed posters. [The dated media manifest](data/portrait-media-2026-10-30.json) records the published source URLs and media metadata. The song and story page now provides inline playback and a full-size link. Current video availability depends on the linked media source. The [Music Universe](https://auraofintelligence.github.io/i-C-infinity-music-universe/) maintains the broader album catalogue.
 
 ## Licence
 
